@@ -20,8 +20,6 @@
 ![GCC](https://img.shields.io/badge/GCC-Make-A42E2B?style=flat-square&logo=gnu&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-[Demo](#-demo) · [Features](#-features) · [How it works](#-how-it-works) · [Memory safety](#-memory-safety) · [Debugger](#-interactive-debugger) · [Quick start](#-quick-start) · [Roadmap](#-roadmap)
-
 </div>
 
 ---
